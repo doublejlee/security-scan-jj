@@ -1,8 +1,8 @@
 # security-scan-jj
 A guided DevSecOps practical using SAST, SCA and DAST with GitHub Actions.
-# Security Scan Practical — AB
+# Security Scan Practical — JJ
 
-Student initials: AB
+Student initials: JJ
 
 This repository demonstrates SAST, SCA and DAST scanning with GitHub Actions.
 
